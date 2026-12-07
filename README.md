@@ -8,9 +8,6 @@
 
 <h2 align="center">👨🏻‍💻 About me:</h2>
 <p align="justify">I am an enthusiastic programmer with a strong passion for technology and innovation. My journey is guided by an endless curiosity and a desire to explore new frontiers in programming. I thrive on solving intricate problems and constantly seek opportunities to challenge myself and elevate my skills to new heights. My interests includes:</p>
-<p align="center">
-   <img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=30&center=true&vCenter=true&width=450&duration=1500&pause=1000&lines=DevOps+Engineer;Cloud+Engineer;Network+Engineer" width="auto" height="35" alt="Typing"/>
-</p>
 <br>
 <h2 align="center">💻 My tech stack:</h2>
 <table align="center">
