@@ -23,7 +23,7 @@
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxZ-dutSyOE945f257BLm58bWp6vv2rt_HRDe92umCNg&s=10" width="65" height="65" alt="HTML"/><br><b>Terraform</b></td>
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjyeDtesi2SXG7Z3qMm3vpkBDsVLmhwBQsjX0c5rFbBA&s" width="65" height="65" alt="HTML"/><br><b>Prometheous</b></td>
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIEi4IJ9OAk3ofbvB-I5ue3Uk26fryPluX_GHzvKvzcg&s=10" width="65" height="65" alt="HTML"/><br><b>Grafana</b></td>
-   <td align="center"><img src="https://a.slack-edge.com/80588/img/services/jenkins-ci_512.png" width="65" height="65" alt="HTML"/><br><b>Grafana</b></td>
+   <td align="center"><img src="https://a.slack-edge.com/80588/img/services/jenkins-ci_512.png" width="65" height="65" alt="HTML"/><br><b>Jenkins</b></td>
   
 </tr>
 </table>
