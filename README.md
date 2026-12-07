@@ -20,6 +20,11 @@
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiuTjiTuMoUbYhFwQv6xq3w4SUZeMdFib7AGiUnZIjNQ&s=10" width="65" height="65" alt="Java"/><br><b>Kubernetes</b></td>
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPFh024sXa8mIYs-6Uqz4Uq6fwStQCyLUtNksUUTfjUUC0DNtR8_JLAjZ&s=10" width="65" height="65" alt="Python"/><br><b>AWS</b></td>
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShzG6syRrtpHfrlk9LOUVuXuO0vf7iLiPLwQo1lfXXhw&s=10" width="65" height="65" alt="HTML"/><br><b>GCP</b></td>
+   <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxZ-dutSyOE945f257BLm58bWp6vv2rt_HRDe92umCNg&s=10" width="65" height="65" alt="HTML"/><br><b>Terraform</b></td>
+   <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjyeDtesi2SXG7Z3qMm3vpkBDsVLmhwBQsjX0c5rFbBA&s" width="65" height="65" alt="HTML"/><br><b>Prometheous</b></td>
+   <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIEi4IJ9OAk3ofbvB-I5ue3Uk26fryPluX_GHzvKvzcg&s=10" width="65" height="65" alt="HTML"/><br><b>Grafana</b></td>
+   <td align="center"><img src="https://a.slack-edge.com/80588/img/services/jenkins-ci_512.png" width="65" height="65" alt="HTML"/><br><b>Grafana</b></td>
+  
 </tr>
 </table>
 <br>
@@ -33,12 +38,6 @@
 ![](https://github-readme-stats.vercel.app/api?username=priyaal01&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/><br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=priyaal01&theme=dark&hide_border=false)<br/><br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=priyaal01&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=priyaal01&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=priyaal01&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
