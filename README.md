@@ -15,7 +15,7 @@
 <h2 align="center">💻 My tech stack:</h2>
 <table align="center">
 <tr>
-   <td align="center"><img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoUcA_lbiuQRjLZeSW5i9hY49lcsag5YSsJMG1jaDwqU4F7bLH" width="65" height="65" alt="C"/><br><b>Linux</b></td>
+   <td align="center"><img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoUcA_lbiuQRjLZeSW5i9hY49lcsag5YSsJMG1jaDwqU4F7bLH" width="75" height="75" alt="C"/><br><b>Linux</b></td>
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRijElqFaGpV1onGo7USvFfGZog0sZSKxDVk-052X3odw&s=10" width="65" height="65" alt="C++"/><br><b>Docker</b></td>
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiuTjiTuMoUbYhFwQv6xq3w4SUZeMdFib7AGiUnZIjNQ&s=10" width="65" height="65" alt="Java"/><br><b>Kubernetes</b></td>
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPFh024sXa8mIYs-6Uqz4Uq6fwStQCyLUtNksUUTfjUUC0DNtR8_JLAjZ&s=10" width="65" height="65" alt="Python"/><br><b>AWS</b></td>
@@ -29,7 +29,6 @@
 </tr>
 </table>
 <br>
-<h2 align="center">📕 Featured repositories:</h2>
 <div align="center">
 <a href="https://github.com/priyaal01/landing-page"></a>
 </div>
@@ -60,9 +59,6 @@
     <img align="center" src="https://cdn.worldvectorlogo.com/logos/official-gmail-icon-2020-.svg" width="55" height="50" alt="Mail" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://preview--priyaals-portfolio.lovable.app/">
-    <img align="center" src="https://cdn.worldvectorlogo.com/logos/chrome-modern-.svg" width="50" height="50" alt="Website"/>
-  </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/priyaal-gayakwad-81866b257/">
     <img align="center" src="https://cdn.worldvectorlogo.com/logos/linkedin-icon-3.svg" width="50" height="50" alt="Linkedin"/>
