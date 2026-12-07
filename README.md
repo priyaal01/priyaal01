@@ -11,19 +11,16 @@
 <p align="center">
    <img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=30&center=true&vCenter=true&width=450&duration=1500&pause=1000&lines=DevOps+Engineer;Cloud+Engineer;Network+Engineer" width="auto" height="35" alt="Typing"/>
 </p>
-<p align="center">Currently learning -> Machine Learning</p>
-<p align="center">Currently working on -> Private Projects</p>
 <br>
 <h2 align="center">💻 My tech stack:</h2>
 <table align="center">
 <tr>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/c-1.svg" width="65" height="65" alt="C"/><br><b>C (Language)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/c.svg" width="65" height="65" alt="C++"/><br><b>C++ (Language)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/java-14.svg" width="65" height="65" alt="Java"/><br><b>Java (Language)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/python-5.svg" width="65" height="65" alt="Python"/><br><b>Python (Language)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/html-1.svg" width="65" height="65" alt="HTML"/><br><b>HTML (Markup)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/css-3.svg" width="65" height="65" alt="CSS"/><br><b>CSS (Stylesheet)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/logo-javascript.svg" width="65" height="65" alt="JavaScript"/><br><b>JavaScript (Language)</b></td>
+   <td align="center"><img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoUcA_lbiuQRjLZeSW5i9hY49lcsag5YSsJMG1jaDwqU4F7bLH" width="65" height="65" alt="C"/><br><b>Linux</b></td>
+   <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRijElqFaGpV1onGo7USvFfGZog0sZSKxDVk-052X3odw&s=10" width="65" height="65" alt="C++"/><br><b>Docker</b></td>
+   <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiuTjiTuMoUbYhFwQv6xq3w4SUZeMdFib7AGiUnZIjNQ&s=10" width="65" height="65" alt="Java"/><br><b>Kubernetes</b></td>
+   <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPFh024sXa8mIYs-6Uqz4Uq6fwStQCyLUtNksUUTfjUUC0DNtR8_JLAjZ&s=10" width="65" height="65" alt="Python"/><br><b>AWS</b></td>
+   <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShzG6syRrtpHfrlk9LOUVuXuO0vf7iLiPLwQo1lfXXhw&s=10" width="65" height="65" alt="HTML"/><br><b>GCP</b></td>
+   <td align="center"><img src="https://avatars.githubusercontent.com/u/18133?s=280&v=4" width="65" height="65" alt="CSS"/><br><b>Git</b></td>
    <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/tailwindcss.svg" width="65" height="65" alt="Tailwind"/><br><b>Tailwind (Framework)</b></td>
    <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/sass-1.svg" width="65" height="65" alt="SCSS"/><br><b>SCSS (Library)</b></td>
    <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/react-1.svg" width="65" height="65" alt="React"/><br><b>React JS (Library)</b></td>
