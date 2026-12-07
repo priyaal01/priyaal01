@@ -20,12 +20,6 @@
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiuTjiTuMoUbYhFwQv6xq3w4SUZeMdFib7AGiUnZIjNQ&s=10" width="65" height="65" alt="Java"/><br><b>Kubernetes</b></td>
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPFh024sXa8mIYs-6Uqz4Uq6fwStQCyLUtNksUUTfjUUC0DNtR8_JLAjZ&s=10" width="65" height="65" alt="Python"/><br><b>AWS</b></td>
    <td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShzG6syRrtpHfrlk9LOUVuXuO0vf7iLiPLwQo1lfXXhw&s=10" width="65" height="65" alt="HTML"/><br><b>GCP</b></td>
-   <td align="center"><img src="https://avatars.githubusercontent.com/u/18133?s=280&v=4" width="65" height="65" alt="CSS"/><br><b>Git</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/tailwindcss.svg" width="65" height="65" alt="Tailwind"/><br><b>Tailwind (Framework)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/sass-1.svg" width="65" height="65" alt="SCSS"/><br><b>SCSS (Library)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/react-1.svg" width="65" height="65" alt="React"/><br><b>React JS (Library)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg" width="65" height="65" alt="NodeJS"/><br><b>Node JS (Runtime)</b></td>
-   <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1-1.svg" width="65" height="65" alt="MongoDB"/><br><b>MongoDB (Database)</b></td>
 </tr>
 </table>
 <br>
