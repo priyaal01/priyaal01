@@ -7,7 +7,7 @@
 </p>
 
 <h2 align="center">👨🏻‍💻 About me:</h2>
-<p align="justify">I am an enthusiastic programmer with a strong passion for technology and innovation. My journey is guided by an endless curiosity and a desire to explore new frontiers in programming. I thrive on solving intricate problems and constantly seek opportunities to challenge myself and elevate my skills to new heights. My interests includes:</p>
+<p align="justify">I am an enthusiastic programmer with a strong passion for technology and innovation. My journey is guided by an endless curiosity and a desire to explore new oppertunities in programming. I thrive on solving intricate problems and constantly seek opportunities to challenge myself and elevate my skills to new heights. My interests includes:</p>
 <br>
 <h2 align="center">💻 My tech stack:</h2>
 <table align="center">
